@@ -1,0 +1,22 @@
+# Deep Learning Model Weights
+*.pth
+*.pt
+cross_efficient_vit.pth
+
+# Transient Datasets, Images, and Videos
+temp_upload/
+my_dataset/
+boxes/
+*.mp4
+*.avi
+*.mov
+*.jpg
+*.jpeg
+*.png
+
+# Python Cache and Environments
+__pycache__/
+*.pyc
+.env
+venv/
+deepfakes/
